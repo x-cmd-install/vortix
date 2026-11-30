@@ -33,27 +33,27 @@ Total: **66,650** lines of code across **142** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.6.0` (2026-11-01)
-- **Last commit**: 2026-11-23
+- **Last commit**: 2026-11-30
 - **Assets in release**: 21
 
 ## Popularity
 
-- **Stars**: 806 · **Forks**: 36 · **Open issues**: 158 · **Contributors**: 13
+- **Stars**: 807 · **Forks**: 36 · **Open issues**: 158 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 247 · **Open PRs**: 3 · **Closed issues**: 148 · **Open issues**: 10 · **Commits**: 696
+- **Releases**: 25 · **Merged PRs**: 248 · **Open PRs**: 3 · **Closed issues**: 148 · **Open issues**: 10 · **Commits**: 697
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 30 | 2 | 2 | 7 | 12 |
-| last60d | 2026-09-30 | 4 | 61 | 2 | 5 | 8 | 75 |
-| 90d | 2026-08-31 | 7 | 130 | 3 | 23 | 9 | 376 |
-| last180d | 2026-06-02 | 11 | 176 | 3 | 30 | 10 | 449 |
-| 360d | 2025-12-04 | 25 | 247 | 3 | 148 | 10 | 649 |
-| last720d | 2024-12-09 | 25 | 247 | 3 | 148 | 10 | 696 |
+| 30d | 2026-10-31 | 1 | 29 | 2 | 2 | 7 | 13 |
+| last60d | 2026-10-01 | 4 | 57 | 2 | 2 | 7 | 76 |
+| 90d | 2026-09-01 | 7 | 129 | 3 | 23 | 9 | 377 |
+| last180d | 2026-06-03 | 11 | 176 | 3 | 30 | 10 | 450 |
+| 360d | 2025-12-05 | 25 | 248 | 3 | 148 | 10 | 650 |
+| last720d | 2024-12-10 | 25 | 248 | 3 | 148 | 10 | 697 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for vortix lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:48:06Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:23:48Z._
