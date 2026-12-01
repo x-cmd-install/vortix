@@ -38,7 +38,7 @@ Total: **66,650** lines of code across **142** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 807 · **Forks**: 36 · **Open issues**: 158 · **Contributors**: 13
+- **Stars**: 806 · **Forks**: 36 · **Open issues**: 158 · **Contributors**: 13
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **66,650** lines of code across **142** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 29 | 2 | 2 | 7 | 13 |
-| last60d | 2026-10-01 | 4 | 57 | 2 | 2 | 7 | 76 |
-| 90d | 2026-09-01 | 7 | 129 | 3 | 23 | 9 | 377 |
-| last180d | 2026-06-03 | 11 | 176 | 3 | 30 | 10 | 450 |
-| 360d | 2025-12-05 | 25 | 248 | 3 | 148 | 10 | 650 |
-| last720d | 2024-12-10 | 25 | 248 | 3 | 148 | 10 | 697 |
+| 30d | 2026-11-01 | 1 | 12 | 2 | 1 | 7 | 13 |
+| last60d | 2026-10-02 | 4 | 56 | 2 | 2 | 7 | 76 |
+| 90d | 2026-09-02 | 7 | 127 | 3 | 23 | 9 | 377 |
+| last180d | 2026-06-04 | 11 | 176 | 3 | 30 | 10 | 450 |
+| 360d | 2025-12-06 | 25 | 248 | 3 | 148 | 10 | 650 |
+| last720d | 2024-12-11 | 25 | 248 | 3 | 148 | 10 | 697 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for vortix lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:23:48Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:50:50Z._
