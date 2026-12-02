@@ -1,0 +1,150 @@
+about:
+  description: "VPN terminal UI (TUI) for WireGuard and OpenVPN with multi-tunnel control, real-time telemetry, and a kill switch."
+  license: MIT
+  homepage: https://crates.io/crates/vortix
+  head: c18ee0e
+  archived: false
+  latestVersion: "v0.6.0"
+  latestRelease: "v0.6.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-02T22:17:40Z
+timeline:
+  created: 2026-01-02
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-01
+  lastRelease: 2026-11-01
+  lastPrerelease: 
+popularity:
+  star: 808
+  watcher: 10
+  fork: 36
+  release: 25
+  contributor: 13
+  pullRequest: 285
+  issue: 158
+language:
+  Rust: 3090522
+  Shell: 108955
+  Tape: 17016
+  Dockerfile: 1857
+  Nix: 1782
+  JavaScript: 1102
+totalBytes: 3221234
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 0
+    mergedPR: 12
+    openPR: 1
+    closedIssue: 1
+    openIssue: 7
+    commit: 14
+  last60d:
+    since: 2026-10-03
+    release: 4
+    mergedPR: 48
+    openPR: 1
+    closedIssue: 2
+    openIssue: 7
+    commit: 77
+  last90d:
+    since: 2026-09-03
+    release: 7
+    mergedPR: 128
+    openPR: 2
+    closedIssue: 23
+    openIssue: 9
+    commit: 378
+  last180d:
+    since: 2026-06-05
+    release: 11
+    mergedPR: 177
+    openPR: 2
+    closedIssue: 30
+    openIssue: 10
+    commit: 451
+  last360d:
+    since: 2025-12-07
+    release: 25
+    mergedPR: 249
+    openPR: 2
+    closedIssue: 148
+    openIssue: 10
+    commit: 651
+  last720d:
+    since: 2024-12-12
+    release: 25
+    mergedPR: 249
+    openPR: 2
+    closedIssue: 148
+    openIssue: 10
+    commit: 698
+total:
+  release: 25
+  mergedPR: 249
+  openPR: 2
+  closedIssue: 148
+  openIssue: 10
+  commit: 698
+---
+path: /home/runner/.x-repo/github.com/Harry-kp/vortix
+collectedAt: 2026-12-02T22:17:43Z
+loc:
+  Rust:
+    code: 69339
+    comments: 2431
+    blanks: 6364
+    files: 115
+  Sh:
+    code: 2034
+    comments: 290
+    blanks: 242
+    files: 17
+  Toml:
+    code: 256
+    comments: 117
+    blanks: 45
+    files: 9
+  Json:
+    code: 95
+    comments: 0
+    blanks: 0
+    files: 1
+  Nix:
+    code: 50
+    comments: 2
+    blanks: 11
+    files: 1
+  Yaml:
+    code: 23
+    comments: 1
+    blanks: 0
+    files: 1
+  JavaScript:
+    code: 21
+    comments: 4
+    blanks: 2
+    files: 1
+  Bitbake:
+    code: 15
+    comments: 6
+    blanks: 4
+    files: 2
+  Dockerfile:
+    code: 13
+    comments: 24
+    blanks: 6
+    files: 1
+  Markdown:
+    code: 0
+    comments: 2292
+    blanks: 631
+    files: 19
+total:
+  code: 72002
+  comments: 10192
+  blanks: 7775
+  files: 167
+---
+
+---
