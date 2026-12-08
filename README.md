@@ -14,11 +14,11 @@ x install vortix
 
 ## Code insight
 
-Total: **73,902** lines of code across **150** files in the top 5 languages.
+Total: **73,939** lines of code across **150** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 71,219 | 2,490 | 6,481 | 118 |
+| Rust | 71,256 | 2,488 | 6,487 | 118 |
 | Sh | 2,078 | 300 | 243 | 19 |
 | Toml | 271 | 121 | 49 | 11 |
 | Python | 112 | 3 | 16 | 1 |
@@ -33,27 +33,27 @@ Total: **73,902** lines of code across **150** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.0` (2026-12-05)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-07
 - **Assets in release**: 21
 
 ## Popularity
 
-- **Stars**: 811 · **Forks**: 36 · **Open issues**: 161 · **Contributors**: 13
+- **Stars**: 812 · **Forks**: 36 · **Open issues**: 161 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 260 · **Open PRs**: 3 · **Closed issues**: 151 · **Open issues**: 10 · **Commits**: 725
+- **Releases**: 26 · **Merged PRs**: 263 · **Open PRs**: 5 · **Closed issues**: 153 · **Open issues**: 8 · **Commits**: 729
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 22 | 2 | 4 | 6 | 0 |
-| last60d | 2026-10-07 | 3 | 59 | 2 | 5 | 7 | 0 |
-| 90d | 2026-09-07 | 8 | 133 | 3 | 25 | 9 | 0 |
-| last180d | 2026-06-09 | 12 | 185 | 3 | 33 | 10 | 0 |
-| 360d | 2025-12-11 | 26 | 260 | 3 | 151 | 10 | 0 |
-| last720d | 2024-12-16 | 26 | 260 | 3 | 151 | 10 | 725 |
+| 30d | 2026-11-08 | 1 | 25 | 4 | 6 | 4 | 43 |
+| last60d | 2026-10-09 | 3 | 62 | 4 | 7 | 5 | 107 |
+| 90d | 2026-09-09 | 8 | 136 | 5 | 27 | 7 | 387 |
+| last180d | 2026-06-11 | 11 | 187 | 5 | 35 | 8 | 467 |
+| 360d | 2025-12-13 | 26 | 263 | 5 | 153 | 8 | 682 |
+| last720d | 2024-12-18 | 26 | 263 | 5 | 153 | 8 | 729 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for vortix lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:24:45Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:23:35Z._
