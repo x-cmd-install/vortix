@@ -14,13 +14,13 @@ x install vortix
 
 ## Code insight
 
-Total: **73,939** lines of code across **150** files in the top 5 languages.
+Total: **73,941** lines of code across **150** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 71,256 | 2,488 | 6,487 | 118 |
 | Sh | 2,078 | 300 | 243 | 19 |
-| Toml | 271 | 121 | 49 | 11 |
+| Toml | 273 | 121 | 50 | 11 |
 | Python | 112 | 3 | 16 | 1 |
 | Json | 95 | 0 | 0 | 1 |
 
@@ -33,27 +33,27 @@ Total: **73,939** lines of code across **150** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.0` (2026-12-05)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-08
 - **Assets in release**: 21
 
 ## Popularity
 
-- **Stars**: 812 · **Forks**: 36 · **Open issues**: 161 · **Contributors**: 13
+- **Stars**: 813 · **Forks**: 36 · **Open issues**: 161 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 263 · **Open PRs**: 5 · **Closed issues**: 153 · **Open issues**: 8 · **Commits**: 729
+- **Releases**: 26 · **Merged PRs**: 265 · **Open PRs**: 4 · **Closed issues**: 153 · **Open issues**: 8 · **Commits**: 732
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 25 | 4 | 6 | 4 | 43 |
-| last60d | 2026-10-09 | 3 | 62 | 4 | 7 | 5 | 107 |
-| 90d | 2026-09-09 | 8 | 136 | 5 | 27 | 7 | 387 |
-| last180d | 2026-06-11 | 11 | 187 | 5 | 35 | 8 | 467 |
-| 360d | 2025-12-13 | 26 | 263 | 5 | 153 | 8 | 682 |
-| last720d | 2024-12-18 | 26 | 263 | 5 | 153 | 8 | 729 |
+| 30d | 2026-11-09 | 1 | 26 | 3 | 6 | 4 | 46 |
+| last60d | 2026-10-10 | 3 | 64 | 3 | 7 | 5 | 110 |
+| 90d | 2026-09-10 | 8 | 137 | 4 | 27 | 7 | 390 |
+| last180d | 2026-06-12 | 11 | 188 | 4 | 35 | 8 | 470 |
+| 360d | 2025-12-14 | 26 | 265 | 4 | 153 | 8 | 685 |
+| last720d | 2024-12-19 | 26 | 265 | 4 | 153 | 8 | 732 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for vortix lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:23:35Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:21:24Z._
