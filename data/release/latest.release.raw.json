@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 30993,
       "digest": "sha256:4b350b4554f1007519fc4e2d76a26e525b09fad4ede33d3060782d590c29d376",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-05T11:03:33Z",
       "updated_at": "2026-12-05T11:03:34Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/dist-manifest.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 706,
       "digest": "sha256:f9fa6d12f93d269010b3fe88b7b997d2e8dd88adf2ca584f98f11c38ef8d5804",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-05T11:03:33Z",
       "updated_at": "2026-12-05T11:03:34Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/sha256.sum"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3283009,
       "digest": "sha256:e84f6300b6f31400fe11f1185dff3f839c3f044334bfa8e63bc36250f6b24dd1",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-05T11:05:12Z",
       "updated_at": "2026-12-05T11:05:13Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-0.7.0-1.x86_64.rpm"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:05b4cbb24b8fd9ffe4c9a494794e4a36c13d36f422ea1a87731650412337ee3b",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-05T11:03:34Z",
       "updated_at": "2026-12-05T11:03:34Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-aarch64-unknown-linux-gnu.tar.xz.sha256"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:840fb3fae3f5889ed748ee5ba4651ee537e110c2ec2df58a7ab2c42c87cdc492",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-05T11:03:34Z",
       "updated_at": "2026-12-05T11:03:35Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-aarch64-unknown-linux-musl.tar.xz.sha256"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 2450964,
       "digest": "sha256:4f897ae1f7840aaeb8da510374db17bc48672b85fd6b99087afd1c2a7438cdc2",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-12-05T11:03:35Z",
       "updated_at": "2026-12-05T11:03:35Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-x86_64-unknown-linux-gnu.tar.xz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 2527724,
       "digest": "sha256:85b6c91e6775658eeea64fac9d74492492b63a0f025a1520fe7406d8e3037410",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-12-05T11:03:35Z",
       "updated_at": "2026-12-05T11:03:36Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-x86_64-unknown-linux-musl.tar.xz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:f27b7b0218ffe4c487b9e8387f4f01425ae2be8d5c824ae4380be36c7b01301b",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-05T11:03:35Z",
       "updated_at": "2026-12-05T11:03:35Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-x86_64-unknown-linux-musl.tar.xz.sha256"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 3304304,
       "digest": "sha256:94015aa28efd42c65cd9bad92aa0faa0a386e8851e2158eb0125dae591e263b1",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-05T11:05:12Z",
       "updated_at": "2026-12-05T11:05:13Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix_0.7.0_amd64.deb"
