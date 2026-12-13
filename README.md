@@ -14,11 +14,11 @@ x install vortix
 
 ## Code insight
 
-Total: **73,941** lines of code across **150** files in the top 5 languages.
+Total: **73,953** lines of code across **150** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 71,256 | 2,488 | 6,487 | 118 |
+| Rust | 71,268 | 2,489 | 6,488 | 118 |
 | Sh | 2,078 | 300 | 243 | 19 |
 | Toml | 273 | 121 | 50 | 11 |
 | Python | 112 | 3 | 16 | 1 |
@@ -33,27 +33,27 @@ Total: **73,941** lines of code across **150** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.0` (2026-12-05)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-12
 - **Assets in release**: 21
 
 ## Popularity
 
-- **Stars**: 813 · **Forks**: 36 · **Open issues**: 161 · **Contributors**: 14
+- **Stars**: 813 · **Forks**: 36 · **Open issues**: 163 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 265 · **Open PRs**: 4 · **Closed issues**: 153 · **Open issues**: 8 · **Commits**: 732
+- **Releases**: 26 · **Merged PRs**: 266 · **Open PRs**: 4 · **Closed issues**: 153 · **Open issues**: 10 · **Commits**: 733
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 26 | 3 | 5 | 2 | 46 |
-| last60d | 2026-10-13 | 3 | 63 | 3 | 7 | 5 | 110 |
-| 90d | 2026-09-13 | 8 | 137 | 4 | 27 | 7 | 390 |
-| last180d | 2026-06-15 | 10 | 185 | 4 | 34 | 8 | 470 |
-| 360d | 2025-12-17 | 26 | 265 | 4 | 153 | 8 | 685 |
-| last720d | 2024-12-22 | 26 | 265 | 4 | 153 | 8 | 732 |
+| 30d | 2026-11-13 | 1 | 27 | 3 | 5 | 4 | 39 |
+| last60d | 2026-10-14 | 3 | 64 | 3 | 7 | 7 | 106 |
+| 90d | 2026-09-14 | 8 | 135 | 4 | 27 | 9 | 257 |
+| last180d | 2026-06-16 | 10 | 186 | 4 | 34 | 10 | 463 |
+| 360d | 2025-12-18 | 26 | 266 | 4 | 153 | 10 | 686 |
+| last720d | 2024-12-23 | 26 | 266 | 4 | 153 | 10 | 733 |
 
 ## Release assets
 
@@ -81,15 +81,6 @@ Total: **73,941** lines of code across **150** files in the top 5 languages.
 | [vortix_0.7.0_amd64.deb](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix_0.7.0_amd64.deb) | 3.2 MiB | `runtime/deb/amd64` |
 | [vortix_0.7.0_arm64.deb](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix_0.7.0_arm64.deb) | 3.1 MiB | `runtime/deb/arm64` |
 
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/vortix). **1** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.4.3` | ⚠️ outdated |
-| Homebrew | `0.7.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for vortix lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `vortix` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -99,4 +90,4 @@ Install metadata for vortix lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:09:37Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:38:19Z._
