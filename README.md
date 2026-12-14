@@ -33,27 +33,27 @@ Total: **73,953** lines of code across **150** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.0` (2026-12-05)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-14
 - **Assets in release**: 21
 
 ## Popularity
 
-- **Stars**: 813 · **Forks**: 36 · **Open issues**: 163 · **Contributors**: 14
+- **Stars**: 814 · **Forks**: 36 · **Open issues**: 163 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 266 · **Open PRs**: 4 · **Closed issues**: 153 · **Open issues**: 10 · **Commits**: 733
+- **Releases**: 26 · **Merged PRs**: 268 · **Open PRs**: 3 · **Closed issues**: 153 · **Open issues**: 10 · **Commits**: 735
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 27 | 3 | 5 | 4 | 39 |
-| last60d | 2026-10-14 | 3 | 64 | 3 | 7 | 7 | 106 |
-| 90d | 2026-09-14 | 8 | 135 | 4 | 27 | 9 | 257 |
-| last180d | 2026-06-16 | 10 | 186 | 4 | 34 | 10 | 463 |
-| 360d | 2025-12-18 | 26 | 266 | 4 | 153 | 10 | 686 |
-| last720d | 2024-12-23 | 26 | 266 | 4 | 153 | 10 | 733 |
+| 30d | 2026-11-14 | 1 | 29 | 2 | 5 | 4 | 41 |
+| last60d | 2026-10-15 | 3 | 66 | 2 | 7 | 7 | 108 |
+| 90d | 2026-09-15 | 8 | 137 | 3 | 27 | 9 | 259 |
+| last180d | 2026-06-17 | 9 | 185 | 3 | 34 | 10 | 465 |
+| 360d | 2025-12-19 | 26 | 268 | 3 | 153 | 10 | 688 |
+| last720d | 2024-12-24 | 26 | 268 | 3 | 153 | 10 | 735 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for vortix lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:38:19Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:20:23Z._
