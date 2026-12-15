@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2073780,
       "digest": "sha256:c29f4641475f26558efa19beb11208a1a57309d9e5184b10a7ba16309c462532",
-      "download_count": 20,
+      "download_count": 23,
       "created_at": "2026-12-05T11:03:33Z",
       "updated_at": "2026-12-05T11:03:34Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-aarch64-apple-darwin.tar.xz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 2347436,
       "digest": "sha256:1925905498b99bb19355b3298425b5b9c0a0ac14927d8871a6dfcbc8caa38f07",
-      "download_count": 12,
+      "download_count": 16,
       "created_at": "2026-12-05T11:03:34Z",
       "updated_at": "2026-12-05T11:03:35Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-aarch64-unknown-linux-musl.tar.xz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 53502,
       "digest": "sha256:74d173ed73d38e042468d7d5b245e8de310ee0dcd38d13314f3b2faf57be3516",
-      "download_count": 30,
+      "download_count": 32,
       "created_at": "2026-12-05T11:03:34Z",
       "updated_at": "2026-12-05T11:03:35Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-installer.sh"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 2208592,
       "digest": "sha256:3a3f91d1e6d51a12083e4175a80ccbc903c7797cea9cb189b6ed9417688d4fae",
-      "download_count": 9,
+      "download_count": 11,
       "created_at": "2026-12-05T11:03:35Z",
       "updated_at": "2026-12-05T11:03:35Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-x86_64-apple-darwin.tar.xz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 2450964,
       "digest": "sha256:4f897ae1f7840aaeb8da510374db17bc48672b85fd6b99087afd1c2a7438cdc2",
-      "download_count": 30,
+      "download_count": 31,
       "created_at": "2026-12-05T11:03:35Z",
       "updated_at": "2026-12-05T11:03:35Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-x86_64-unknown-linux-gnu.tar.xz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 2527724,
       "digest": "sha256:85b6c91e6775658eeea64fac9d74492492b63a0f025a1520fe7406d8e3037410",
-      "download_count": 24,
+      "download_count": 32,
       "created_at": "2026-12-05T11:03:35Z",
       "updated_at": "2026-12-05T11:03:36Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-x86_64-unknown-linux-musl.tar.xz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:f27b7b0218ffe4c487b9e8387f4f01425ae2be8d5c824ae4380be36c7b01301b",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-05T11:03:35Z",
       "updated_at": "2026-12-05T11:03:35Z",
       "browser_download_url": "https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-x86_64-unknown-linux-musl.tar.xz.sha256"
@@ -798,13 +798,13 @@
   "body": "## Vortix 0.7.0: see which apps skip your VPN\n\nYour VPN being \"connected\" doesn't mean every app uses it. 0.7.0 shows you, app by app.\n\n![The Apps view: every app, the network it uses, and LEAK for the ones going around the VPN](https://raw.githubusercontent.com/Harry-kp/vortix/v0.7.0/assets/apps.gif)\n\n### What's new\n\n**See every app's connection.** Press `f` on the Throughput panel. You get a list of the apps using the network, which interface each one uses, and whether that is the VPN:\n\n- `vpn`: going through the tunnel.\n- `LEAK`: going around it. Security Guard turns to `PARTIAL`, names the app and tells you what to do.\n- `blocked`: the kill switch stopped it. On Linux you also see how many packets it stopped.\n\nOn Linux, a small eBPF probe catches connections the moment they start, so even a one-second leak or a single DNS lookup shows up. From the command line, `sudo vortix audit` shows the same thing.\n\n**A tighter kill switch.** It closes more ways around the VPN on macOS and Linux, puts its rules back if other software removes them, and stays on across quitting and restarting Vortix when your VPN drops.\n\n**VPN DNS works in more places.** Linux systems using openresolv, more OpenVPN DNS options, macOS networks that get DNS only from the router, and IPv6-only networks on macOS.\n\n**No half-connected states.** If a connection fails part-way, or you press Ctrl-C, Vortix undoes everything it set up instead of leaving routes or DNS behind.\n\n**Safer profiles.** A downloaded `.ovpn` file can no longer make OpenVPN run commands or write files as root. Passwords and keys inside profiles are hidden in the viewer and kept out of logs.\n\n### Also better\n\n- **NetBird:** a clear \"NetBird isn't installed\" message, and peers not connected yet show as `idle` instead of offline.\n- **Auto-reconnect** tells you why it stopped (for example, a password is needed), and the TUI says \"Stopped — press r\".\n- **OpenVPN** connects with more server setups and older OpenVPN versions.\n- **Small terminals:** everything fits in 80×24.\n- **Lighter:** fewer background processes on every refresh.\n\n### Before you upgrade\n\n- **Some OpenVPN profiles are now refused** if they contain lines that let the profile run commands or write files as root. Vortix names the line. Remove it, then re-import the profile. The first `sudo vortix` after upgrading tells you if any of yours are affected.\n- **Scripts:** `vortix delete` with `--json` or `-q` now needs `--yes`.\n\nFull details: [upgrading from 0.6.0](https://github.com/Harry-kp/vortix/blob/main/docs/MIGRATION.md#upgrading-from-060-to-070) · [full changelog](https://github.com/Harry-kp/vortix/blob/main/CHANGELOG.md)\n\n### Install or upgrade\n\n| | |\n|---|---|\n| Homebrew | `brew upgrade vortix` |\n| Cargo | `cargo binstall vortix` |\n| npm | `npm install -g @harry-kp/vortix` |\n| Debian / Ubuntu, Fedora | the `.deb` or `.rpm` under Assets below |\n| Anything else | `vortix update` |\n\n## Install vortix 0.7.0\n\n### Install prebuilt binaries via shell script\n\n```sh\ncurl --proto '=https' --tlsv1.2 -LsSf https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-installer.sh | sh\n```\n\n## Download vortix 0.7.0\n\n|  File  | Platform | Checksum |\n|--------|----------|----------|\n| [vortix-aarch64-apple-darwin.tar.xz](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-aarch64-apple-darwin.tar.xz) | Apple Silicon macOS | [checksum](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-aarch64-apple-darwin.tar.xz.sha256) |\n| [vortix-x86_64-apple-darwin.tar.xz](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-x86_64-apple-darwin.tar.xz) | Intel macOS | [checksum](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-x86_64-apple-darwin.tar.xz.sha256) |\n| [vortix-aarch64-unknown-linux-gnu.tar.xz](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-aarch64-unknown-linux-gnu.tar.xz) | ARM64 Linux | [checksum](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-aarch64-unknown-linux-gnu.tar.xz.sha256) |\n| [vortix-x86_64-unknown-linux-gnu.tar.xz](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-x86_64-unknown-linux-gnu.tar.xz) | x64 Linux | [checksum](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-x86_64-unknown-linux-gnu.tar.xz.sha256) |\n| [vortix-aarch64-unknown-linux-musl.tar.xz](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-aarch64-unknown-linux-musl.tar.xz) | ARM64 MUSL Linux | [checksum](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-aarch64-unknown-linux-musl.tar.xz.sha256) |\n| [vortix-x86_64-unknown-linux-musl.tar.xz](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-x86_64-unknown-linux-musl.tar.xz) | x64 MUSL Linux | [checksum](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix-x86_64-unknown-linux-musl.tar.xz.sha256) |\n\n\n\n",
   "reactions": {
     "url": "https://api.github.com/repos/Harry-kp/vortix/releases/470246700/reactions",
-    "total_count": 1,
+    "total_count": 3,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
-    "hooray": 0,
+    "hooray": 1,
     "confused": 0,
-    "heart": 0,
+    "heart": 1,
     "rocket": 1,
     "eyes": 0
   }
