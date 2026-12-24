@@ -38,22 +38,22 @@ Total: **74,221** lines of code across **150** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 822 · **Forks**: 38 · **Open issues**: 165 · **Contributors**: 14
+- **Stars**: 823 · **Forks**: 39 · **Open issues**: 165 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 273 · **Open PRs**: 6 · **Closed issues**: 155 · **Open issues**: 10 · **Commits**: 744
+- **Releases**: 26 · **Merged PRs**: 273 · **Open PRs**: 7 · **Closed issues**: 155 · **Open issues**: 10 · **Commits**: 744
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 24 | 6 | 5 | 2 | 48 |
-| last60d | 2026-10-24 | 3 | 63 | 6 | 9 | 7 | 112 |
-| 90d | 2026-09-24 | 8 | 131 | 6 | 20 | 9 | 171 |
-| last180d | 2026-06-26 | 9 | 186 | 6 | 33 | 10 | 473 |
-| 360d | 2025-12-28 | 26 | 273 | 6 | 155 | 10 | 697 |
-| last720d | 2025-01-02 | 26 | 273 | 6 | 155 | 10 | 744 |
+| 30d | 2026-11-24 | 1 | 24 | 7 | 5 | 2 | 48 |
+| last60d | 2026-10-25 | 2 | 63 | 7 | 9 | 7 | 112 |
+| 90d | 2026-09-25 | 8 | 122 | 7 | 17 | 9 | 171 |
+| last180d | 2026-06-27 | 9 | 186 | 7 | 33 | 10 | 473 |
+| 360d | 2025-12-29 | 26 | 273 | 7 | 155 | 10 | 697 |
+| last720d | 2025-01-03 | 26 | 273 | 7 | 155 | 10 | 744 |
 
 ## Release assets
 
@@ -81,6 +81,15 @@ Total: **74,221** lines of code across **150** files in the top 5 languages.
 | [vortix_0.7.0_amd64.deb](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix_0.7.0_amd64.deb) | 3.2 MiB | `runtime/deb/amd64` |
 | [vortix_0.7.0_arm64.deb](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix_0.7.0_arm64.deb) | 3.1 MiB | `runtime/deb/arm64` |
 
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/vortix). **1** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.4.3` | ⚠️ outdated |
+| Homebrew | `0.7.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for vortix lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `vortix` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +99,4 @@ Install metadata for vortix lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:23:25Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:37:53Z._
