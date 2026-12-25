@@ -38,7 +38,7 @@ x install vortix
 
 ## 流行度
 
-- **Star**: 823 · **Fork**: 39 · **开放 issue**: 165 · **贡献者**: 14
+- **Star**: 825 · **Fork**: 39 · **开放 issue**: 165 · **贡献者**: 14
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install vortix
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 24 | 7 | 5 | 2 | 48 |
-| last60d | 2026-10-25 | 2 | 63 | 7 | 9 | 7 | 112 |
-| 90d | 2026-09-25 | 8 | 122 | 7 | 17 | 9 | 171 |
-| last180d | 2026-06-27 | 9 | 186 | 7 | 33 | 10 | 473 |
-| 360d | 2025-12-29 | 26 | 273 | 7 | 155 | 10 | 697 |
-| last720d | 2025-01-03 | 26 | 273 | 7 | 155 | 10 | 744 |
+| 30d | 2026-11-25 | 1 | 24 | 7 | 5 | 2 | 48 |
+| last60d | 2026-10-26 | 2 | 62 | 7 | 9 | 7 | 112 |
+| 90d | 2026-09-26 | 7 | 110 | 7 | 15 | 9 | 171 |
+| last180d | 2026-06-28 | 9 | 186 | 7 | 32 | 10 | 473 |
+| 360d | 2025-12-30 | 26 | 273 | 7 | 155 | 10 | 697 |
+| last720d | 2025-01-04 | 26 | 273 | 7 | 155 | 10 | 744 |
 
 ## Release 资产
 
@@ -81,15 +81,6 @@ x install vortix
 | [vortix_0.7.0_amd64.deb](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix_0.7.0_amd64.deb) | 3.2 MiB | `runtime/deb/amd64` |
 | [vortix_0.7.0_arm64.deb](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix_0.7.0_arm64.deb) | 3.1 MiB | `runtime/deb/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/vortix) 上共有 **6** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.4.3` | ⚠️ outdated |
-| Homebrew | `0.7.0` | ✅ latest |
-
 ## 改进这些数据
 
 vortix 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `vortix` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -99,4 +90,4 @@ vortix 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:37:55Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T06:40:55Z._
