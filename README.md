@@ -48,12 +48,12 @@ Total: **74,221** lines of code across **150** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 23 | 7 | 5 | 2 | 46 |
-| last60d | 2026-10-31 | 2 | 53 | 7 | 9 | 7 | 62 |
-| 90d | 2026-10-01 | 5 | 81 | 7 | 9 | 7 | 123 |
-| last180d | 2026-07-03 | 9 | 184 | 7 | 32 | 10 | 471 |
-| 360d | 2026-01-04 | 25 | 271 | 7 | 155 | 10 | 689 |
-| last720d | 2025-01-09 | 26 | 273 | 7 | 155 | 10 | 744 |
+| 30d | 2026-12-01 | 1 | 23 | 7 | 5 | 2 | 46 |
+| last60d | 2026-11-01 | 2 | 36 | 7 | 8 | 7 | 62 |
+| 90d | 2026-10-02 | 5 | 80 | 7 | 9 | 7 | 123 |
+| last180d | 2026-07-04 | 9 | 184 | 7 | 32 | 10 | 471 |
+| 360d | 2026-01-05 | 25 | 268 | 7 | 155 | 10 | 689 |
+| last720d | 2025-01-10 | 26 | 273 | 7 | 155 | 10 | 744 |
 
 ## Release assets
 
@@ -81,6 +81,15 @@ Total: **74,221** lines of code across **150** files in the top 5 languages.
 | [vortix_0.7.0_amd64.deb](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix_0.7.0_amd64.deb) | 3.2 MiB | `runtime/deb/amd64` |
 | [vortix_0.7.0_arm64.deb](https://github.com/Harry-kp/vortix/releases/download/v0.7.0/vortix_0.7.0_arm64.deb) | 3.1 MiB | `runtime/deb/arm64` |
 
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/vortix). **1** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.4.3` | ⚠️ outdated |
+| Homebrew | `0.7.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for vortix lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `vortix` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +99,4 @@ Install metadata for vortix lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:58:16Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:01:38Z._
